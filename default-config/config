@@ -258,11 +258,11 @@ Style FvwmIdent WindowListSkip
 #      14 - FvwmIconMan Iconified Button
 ###########
 Colorset 0  fg #ffffff, bg #003c3c, hi, sh, Plain, NoShape
-Colorset 1  fg, bg grey75, hi, sh, Plain, NoShape
-Colorset 2  fg, bg steelblue4, hi, sh, Plain, NoShape
-Colorset 3  fg, bg grey75, hi, sh, Plain, NoShape
-Colorset 4  fg, bg steelblue4, hi, sh, Plain, NoShape
-Colorset 5  fg #000000, bg #dddddd, hi, sh, Plain, NoShape
+Colorset 1  fg, bg lightgrey, hi, sh, Plain, NoShape
+Colorset 2  fg, bg ivory4, hi, sh, Plain, NoShape
+Colorset 3  fg, bg lightgrey, hi, sh, Plain, NoShape
+Colorset 4  fg, bg ivory4, hi, sh, Plain, NoShape
+Colorset 5  fg #000000, bg ivory2, hi, sh, Plain, NoShape
 Colorset 6  fg #dddddd, bg #2d2d2d, hi, sh, Plain, NoShape
 Colorset 7  fg grey30, bg #dddddd, hi, sh, Plain, NoShape
 Colorset 8  fg #ffffff, bg #003c3c, hi, sh, Plain, NoShape
